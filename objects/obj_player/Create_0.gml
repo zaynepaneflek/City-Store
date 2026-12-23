@@ -1,3 +1,9 @@
-move_speed = 1;
+enum PlayerState {
+    Idle,
+    Interact
+}
 
-tilemap = layer_tilemap_get_id("Tile_Col");
+state = PlayerState.Idle;
+interact_target = noone;
+on_interact_done = undefined;
+facing_dir = "down"; // Tracks last facing direction when idle
