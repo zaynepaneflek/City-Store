@@ -5,8 +5,11 @@
     {"name":"Tile Sets","order":3,"path":"folders/Tile Sets.yy",},
   ],
   "ResourceOrderSettings":[
-    {"name":"obj_solid","order":2,"path":"objects/obj_solid/obj_solid.yy",},
+    {"name":"obj_interactive","order":2,"path":"objects/obj_interactive/obj_interactive.yy",},
+    {"name":"obj_intr_circle","order":3,"path":"objects/obj_intr_circle/obj_intr_circle.yy",},
     {"name":"obj_tv","order":1,"path":"objects/obj_tv/obj_tv.yy",},
+    {"name":"spr_intr_circle","order":9,"path":"sprites/spr_intr_circle/spr_intr_circle.yy",},
+    {"name":"spr_player_idle_up","order":10,"path":"sprites/spr_player_idle_up/spr_player_idle_up.yy",},
     {"name":"spr_player_intr_up","order":4,"path":"sprites/spr_player_intr_up/spr_player_intr_up.yy",},
     {"name":"spr_player_walk_down","order":8,"path":"sprites/spr_player_walk_down/spr_player_walk_down.yy",},
     {"name":"spr_player_walk_left","order":7,"path":"sprites/spr_player_walk_left/spr_player_walk_left.yy",},

@@ -1,11 +1,15 @@
 if (state == PlayerState.Interact && sprite_index == spr_player_intr_up) {
-    if (is_callable(on_interact_done)) {
-        on_interact_done(interact_target);
-    }
+    var _cb = on_interact_done;
+    var _target = interact_target;
 
-    interact_target = noone;
+    facing_dir = pre_interact_facing;
     on_interact_done = undefined;
+    interact_target = noone;
     state = PlayerState.Idle;
-    sprite_index = spr_player_idle_down;
+    sprite_index = (facing_dir == "up") ? spr_player_idle_up : spr_player_idle_down;
     image_index = 0;
+
+    if (is_callable(_cb)) {
+        _cb(_target);
+    }
 }
