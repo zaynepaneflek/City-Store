@@ -12,11 +12,16 @@ if (state == PlayerState.Idle) {
     var _mx = _h * _spd;
     var _my = _v * _spd;
 
-    if (!place_meeting(x + _mx, y, obj_solid)) x += _mx;
-    if (!place_meeting(x, y + _my, obj_solid)) y += _my;
+    var _has_tilemap = (variable_instance_exists(id, "tilemap") && tilemap != -1);
+    if (!place_meeting(x + _mx, y, obj_solid) && (!_has_tilemap || !place_meeting(x + _mx, y, tilemap))) {
+        x += _mx;
+    }
+    if (!place_meeting(x, y + _my, obj_solid) && (!_has_tilemap || !place_meeting(x, y + _my, tilemap))) {
+        y += _my;
+    }
 
     // Pick directional walk sprite or fall back to idle
-if (_h < 0) {
+    if (_h < 0) {
         facing_dir = "left";
         sprite_index = spr_player_walk_left;
         image_speed = 1;
@@ -56,3 +61,4 @@ if (_h < 0) {
 }
 
 depth = -y;
+
