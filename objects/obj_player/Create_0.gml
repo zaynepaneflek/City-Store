@@ -7,7 +7,6 @@ state = PlayerState.Idle;
 facing_dir = "down";
 pre_interact_facing = "down";
 
-move_speed = 0.6;
 prompt_range = 15;
 interact_range = 10;
 

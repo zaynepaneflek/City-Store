@@ -1,4 +1,4 @@
-if (state == PlayerState.Interact && sprite_index == spr_player_intr_up) {
+if (state == PlayerState.Interact) {
     var _cb = on_interact_done;
     var _target = interact_target;
 
@@ -9,7 +9,7 @@ if (state == PlayerState.Interact && sprite_index == spr_player_intr_up) {
     sprite_index = (facing_dir == "up") ? spr_player_idle_up : spr_player_idle_down;
     image_index = 0;
 
-    if (is_callable(_cb)) {
+    if (is_callable(_cb) && _target != noone && instance_exists(_target)) {
         _cb(_target);
     }
 }
